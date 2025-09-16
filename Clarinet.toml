@@ -1,0 +1,34 @@
+[project]
+name = "supply-chain-transparency"
+description = "A comprehensive supply chain tracking system"
+authors = ["Supply Chain Developer"]
+telemetry = false
+
+[contracts.product-lifecycle]
+path = "contracts/product-lifecycle.clar"
+clarity_version = 2
+epoch = 2.1
+
+[contracts.logistics-tracker]
+path = "contracts/logistics-tracker.clar"
+clarity_version = 2
+epoch = 2.1
+
+[repl]
+costs_version = 3
+parser_version = 2
+
+[[repl.network.accounts]]
+name = "deployer"
+address = "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM"
+balance = 100000000000000
+
+[[repl.network.accounts]]
+name = "wallet_1"
+address = "ST1SJ3DTE5DN7X54YDH5D64R3BCB6A2AG2ZQ8YPD5"
+balance = 100000000000000
+
+[[repl.network.accounts]]
+name = "wallet_2"
+address = "ST2CY5V39NHDPWSXMW9QDT3HC3GD6Q6XX4CFRK9AG"
+balance = 100000000000000

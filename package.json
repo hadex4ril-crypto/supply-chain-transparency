@@ -1,0 +1,23 @@
+{
+  "name": "supply-chain-transparency",
+  "version": "1.0.0",
+  "description": "A comprehensive supply chain tracking system that provides end-to-end visibility",
+  "main": "index.js",
+  "scripts": {
+    "test": "clarinet test",
+    "check": "clarinet check",
+    "console": "clarinet console"
+  },
+  "keywords": [
+    "blockchain",
+    "supply-chain",
+    "transparency",
+    "clarity",
+    "stacks"
+  ],
+  "author": "Supply Chain Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "@stacks/clarity": "^1.0.0"
+  }
+}
